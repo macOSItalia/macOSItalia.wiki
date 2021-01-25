@@ -33,7 +33,8 @@ Durante questa procedura è possibile che venga richiesta la password di un uten
 
 Se malauguratamente non riusciste ad accedere alla recovery si potrebbe tentare l'avvio da **macOS Recovery tramite internet**. In tal caso, durante l'avvio compare un globo che gira anziché il logo Apple
 
-![](https://d3nevzfk7ii3be.cloudfront.net/igi/D4QQZ3RrxlwMsuvw.large) 
+<img src="https://d3nevzfk7ii3be.cloudfront.net/igi/D4QQZ3RrxlwMsuvw.large" height="380" width="480">
+
 
 Per eseguire l'avvio manualmente mediante il recupero tramite internet, tieni premuta una di queste combinazioni di tasti all'avvio:
 
