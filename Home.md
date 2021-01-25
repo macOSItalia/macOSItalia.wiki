@@ -5,6 +5,16 @@ Qui troverai guide e raccolte di software utili e interessanti per il tuo Mac! �
 Siete liberi di contribuire come meglio potete e consigliarci nuovi topic e guide da scrivere o rivisitare
 
 ## Domande e richieste più comuni
-* [Creare USB bootabile da Mac](https://github.com/macOSItalia/wiki/wiki/USB-from-Mac)
+
+### USB bootabile
+* [Creare USB bootabile da Mac](https://github.com/macOSItalia/wiki/wiki/USB-from-Mac) (procedura più sicura ed affidabile)
 * Creare USB bootabile da Windows
 * Creare USB bootabile da Linux
+
+### Combinazione tasti all'avvio
+* [Recovery](https://github.com/macOSItalia/wiki/wiki/Recovery)
+* [Assistente di avvio](https://github.com/macOSItalia/wiki/wiki/Assistente-di-avvio)
+* [Reimposta NVRAM](https://github.com/macOSItalia/wiki/wiki/Reimposta-NVRAM)
+* [Modalità sicura](https://github.com/macOSItalia/wiki/wiki/Modalita-sicura)
+* [Diagnosi Apple](https://github.com/macOSItalia/wiki/wiki/Diagnosi-Apple)
+* [Verbose](https://github.com/macOSItalia/wiki/wiki/Verbose)
