@@ -14,7 +14,7 @@ Siete liberi di contribuire come meglio potete e consigliarci nuovi topic e guid
 ### Combinazione tasti all'avvio
 * [Recovery](https://github.com/macOSItalia/wiki/wiki/Recovery)
 * [Assistente di avvio](https://github.com/macOSItalia/wiki/wiki/Assistente-di-avvio) (o Bootloader)
-* [Reimposta NVRAM](https://github.com/macOSItalia/wiki/wiki/Reimposta-NVRAM)
+* [Reimposta NVRAM](https://github.com/macOSItalia/wiki/wiki/NVRAM)
 * [Diagnosi Apple](https://github.com/macOSItalia/wiki/wiki/Diagnosi-Apple)
 * [Verbose](https://github.com/macOSItalia/wiki/wiki/Verbose)
 
