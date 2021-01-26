@@ -18,3 +18,6 @@ Siete liberi di contribuire come meglio potete e consigliarci nuovi topic e guid
 * [Modalità sicura](https://github.com/macOSItalia/wiki/wiki/Modalita-sicura)
 * [Diagnosi Apple](https://github.com/macOSItalia/wiki/wiki/Diagnosi-Apple)
 * [Verbose](https://github.com/macOSItalia/wiki/wiki/Verbose)
+
+### Altro
+* [Vintage/abandoned Software & OS](https://winworldpc.com/library/operating-systems)
