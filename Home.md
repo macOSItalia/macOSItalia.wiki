@@ -6,6 +6,10 @@ Siete liberi di contribuire come meglio potete e consigliarci nuovi topic e guid
 
 ## Domande e richieste più comuni
 
+
+### Informazioni generali sui dispositivi Apple
+* [MacTracker](https://mactracker.ca)
+
 ### Compatibilità app e giochi su M1 (arm64)
 * [Does it ARM?](https://doesitarm.com)
 
