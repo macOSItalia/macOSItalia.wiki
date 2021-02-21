@@ -6,6 +6,9 @@ Siete liberi di contribuire come meglio potete e consigliarci nuovi topic e guid
 
 ## Domande e richieste più comuni
 
+### Compatibilità app e giochi su M1 (arm64)
+* [Does it ARM?](https://doesitarm.com)
+
 ### USB bootabile
 * [Creare USB bootabile da Mac](https://github.com/macOSItalia/wiki/wiki/USB-from-Mac) (procedura più sicura ed affidabile)
 * Creare USB bootabile da Windows
