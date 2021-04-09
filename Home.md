@@ -6,6 +6,8 @@ Siete liberi di contribuire come meglio potete e consigliarci nuovi topic e guid
 
 ## Domande e richieste più comuni
 
+### Batteria
+* 
 
 ### Informazioni generali sui dispositivi Apple
 * [MacTracker](https://mactracker.ca)
