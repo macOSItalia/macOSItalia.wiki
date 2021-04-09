@@ -7,7 +7,7 @@ Siete liberi di contribuire come meglio potete e consigliarci nuovi topic e guid
 ## Domande e richieste più comuni
 
 ### Batteria
-* 
+* [Come preservare la batteria e altri suggerimenti](https://github.com/macOSItalia/wiki/wiki/Battery)
 
 ### Informazioni generali sui dispositivi Apple
 * [MacTracker](https://mactracker.ca)
